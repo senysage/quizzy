@@ -1,0 +1,27 @@
+{
+  "name": "quizzy-server",
+  "version": "1.0.0",
+  "description": "Сервер для приложения квизов",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.3.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.1.1",
+    "socket.io": "^4.8.0"
+  },
+  "devDependencies": {
+    "@types/multer": "^2.2.0",
+    "jest": "^30.4.2",
+    "nodemon": "^3.1.7"
+  }
+}
